@@ -77,6 +77,8 @@
 <b>PR Terakhir</b>
 
 <!-- recent_prs:start -->
+- <a href="https://github.com/mvithor/abseninaja_frontend/pull/5">feat(kantin-fe): UI rekening pedagang, tarik dana mandiri PG, persetujuan Super Admin, dan pengembalian saldo murid</a> — <a href="https://github.com/mvithor/abseninaja_frontend">mvithor/abseninaja_frontend</a>
+- <a href="https://github.com/mvithor/abseninaja_frontend/pull/4">feat(wali-kantin): integrasi UI isi saldo Payment Gateway (VA/QRIS), daftar tagihan, dan cek status</a> — <a href="https://github.com/mvithor/abseninaja_frontend">mvithor/abseninaja_frontend</a>
 - <a href="https://github.com/mvithor/abseninaja_frontend/pull/3">feat(kantin-fe): sambungkan foto menu ke unggah berkas terkelola dan tutup input foto_url bebas</a> — <a href="https://github.com/mvithor/abseninaja_frontend">mvithor/abseninaja_frontend</a>
 - <a href="https://github.com/mvithor/abseninaja_frontend/pull/2">fix(kantin-fe): sembunyikan kode_qr murid dari daftar/struk (K2) dan selaraskan filter STATUS_MURID (K3)</a> — <a href="https://github.com/mvithor/abseninaja_frontend">mvithor/abseninaja_frontend</a>
 - <a href="https://github.com/supabase/postgres-meta/pull/1044">feat(types): add bigint support for PostgreSQL int8 (64-bit integer)</a> — <a href="https://github.com/supabase/postgres-meta">supabase/postgres-meta</a>
