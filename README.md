@@ -77,11 +77,11 @@
 <b>PR Terakhir</b>
 
 <!-- recent_prs:start -->
+- <a href="https://github.com/mvithor/abseninaja_frontend/pull/11">feat(kantin): polish operasional EduPay (pilih kelas kegiatan, Saku Koperasi POS, ekspor CSV aman, cetak struk, ambang saldo, ringkasan bulanan)</a> — <a href="https://github.com/mvithor/abseninaja_frontend">mvithor/abseninaja_frontend</a>
+- <a href="https://github.com/mvithor/abseninaja_frontend/pull/10">feat(kantin): lengkapi UI dan validasi 4 tahap EduPay Pockets (Saku, Koperasi Sekolah, Kegiatan Resmi, dan Tabungan Semester)</a> — <a href="https://github.com/mvithor/abseninaja_frontend">mvithor/abseninaja_frontend</a>
 - <a href="https://github.com/mvithor/abseninaja_frontend/pull/7">feat(kantin): tambah cetak QR meja kantin, notifikasi masuk realtime, mode QR HP di Kasir POS, dan Portal Web EduPay Murid</a> — <a href="https://github.com/mvithor/abseninaja_frontend">mvithor/abseninaja_frontend</a>
 - <a href="https://github.com/mvithor/abseninaja_frontend/pull/6">feat(kantin-ui): selaraskan UI modul Kantin lintas portal dengan sistem desain baru</a> — <a href="https://github.com/mvithor/abseninaja_frontend">mvithor/abseninaja_frontend</a>
 - <a href="https://github.com/mvithor/abseninaja_frontend/pull/5">feat(kantin-fe): UI rekening pedagang, tarik dana mandiri PG, persetujuan Super Admin, dan pengembalian saldo murid</a> — <a href="https://github.com/mvithor/abseninaja_frontend">mvithor/abseninaja_frontend</a>
-- <a href="https://github.com/mvithor/abseninaja_frontend/pull/4">feat(wali-kantin): integrasi UI isi saldo Payment Gateway (VA/QRIS), daftar tagihan, dan cek status</a> — <a href="https://github.com/mvithor/abseninaja_frontend">mvithor/abseninaja_frontend</a>
-- <a href="https://github.com/mvithor/abseninaja_frontend/pull/3">feat(kantin-fe): sambungkan foto menu ke unggah berkas terkelola dan tutup input foto_url bebas</a> — <a href="https://github.com/mvithor/abseninaja_frontend">mvithor/abseninaja_frontend</a>
 <!-- recent_prs:end -->
 
 </div>
